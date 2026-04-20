@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RiesgosCero Patrimonial</title>
+</head>
+<body>
+<iframe src="https://script.google.com/a/macros/reacciones.com/s/AKfycby0GgkI52hMsFZ6D-LB31KiRf8ZNaUbOjXfsZDmWSKshQYUf4pcE6UtSABIfFlFt6jh/exec"
+width="100%"
+height="100%"
+allowfullscreen="true"
+style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;"></iframe>
+<script>
+function()
+window.onload
+document.queryselector('iframe').requestFullscreen().catch((err) => f
+console.error( Error attempting to enable full-screen mode: $terr.message}');
+)};
+};
+</script>
+</body>
+</html>
